@@ -1,0 +1,69 @@
+<!-- dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bank Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">MyBank</div>
+      <nav>
+        <a href="#account-details" class="active">Account Details</a>
+        <a href="#transactions">Transaction History</a>
+        <a href="#statement">Statement</a>
+      </nav>
+    </aside>
+    <!-- Main dashboard content -->
+    <main class="dashboard-main">
+      <section id="account-details" class="card">
+        <h2>Account Details</h2>
+        <ul>
+          <li><strong>Account Holder:</strong> Jane Doe</li>
+          <li><strong>Account Number:</strong> 109845763400</li>
+          <li><strong>Balance:</strong> ₹1,20,000</li>
+          <li><strong>Card Number:</strong> 1234 5678 9012 3456</li>
+        </ul>
+      </section>
+      <section id="transactions" class="card">
+        <h2>Transaction History</h2>
+        <table>
+          <tr>
+            <th>Date</th>
+            <th>Description</th>
+            <th>Amount</th>
+            <th>Type</th>
+          </tr>
+          <tr>
+            <td>10 Sep 2025</td>
+            <td>Salary Credit</td>
+            <td>₹60,000</td>
+            <td>Credit</td>
+          </tr>
+          <tr>
+            <td>09 Sep 2025</td>
+            <td>Online Shopping</td>
+            <td>₹5,000</td>
+            <td>Debit</td>
+          </tr>
+          <tr>
+            <td>08 Sep 2025</td>
+            <td>Cafe</td>
+            <td>₹500</td>
+            <td>Debit</td>
+          </tr>
+        </table>
+      </section>
+      <section id="statement" class="card">
+        <h2>Statement</h2>
+        <p>Download your statement: <a href="#">PDF</a></p>
+      </section>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+</html>
